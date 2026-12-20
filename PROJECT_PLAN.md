@@ -32,6 +32,20 @@ The assignment is currently in data collection, with processing work beginning a
 
 Statuses are deliberately broad. Update them when the team confirms progress; do not treat “substantially complete” as formal sign-off.
 
+## Proposed processing work-package split
+
+The following decomposition is proposed for team discussion and allocation. It identifies substantial outputs, not individual assignments or detailed procedures. Keep work-package ownership unassigned until the team agrees it.
+
+| Processing work package | Scope | Main output / handoff |
+|---|---|---|
+| QwikVBT video processing | Manually process the collected assignment videos in QwikVBT; enter participant and load identifiers; retain the plate-selection screenshot and export for each trial. Requires access to the videos and a premium QwikVBT account. | Labelled QwikVBT exports and their associated plate-selection screenshots. |
+| RepOne data quality checking | Review the device-preprocessed RepOne outputs, including ROM and MVC, and identify possible phantom or otherwise questionable repetitions. | Checked RepOne records with questionable repetitions flagged for reconciliation rather than silently removed. |
+| Vicon data processing | Finalise the Vicon processing workflow, address marker/reflector gaps, segment repetitions actually performed, and calculate the required velocity outcomes, including MCV. Requires appropriate Vicon/data-processing and Python capability. | Reproducible, quality-checked per-repetition Vicon measurements, with processing decisions and limitations traceable. |
+| Cross-source repetition matching and reconciliation | Match QwikVBT, RepOne and Vicon records to the study/session record by participant, load, trial and repetition; use timestamps to investigate identifier typos; identify extra performed repetitions and resolve discrepancies between sources. Vicon-to-repetition matching remains to be established within this work. | A reconciled record of which measurements correspond to each repetition actually performed, with unresolved or excluded records clearly flagged and reasons retained. |
+| Analysis-dataset assembly and curation | Bring the reconciled source outputs together in a consistent, accessible structure for the wider team; define the variables and preserve links back to source records. | A documented, analysis-ready dataset and supporting variable definitions, suitable for SPSS or an equivalent package. |
+
+These packages have distinct handoffs but are dependent on one another: device-specific processing produces source outputs; Vicon segmentation and cross-source matching establish the actual repetitions; dataset assembly uses the reconciled records. The packages can progress in parallel where their inputs are available. Statistical analysis remains a separate subsequent work package.
+
 ## Known contribution history
 
 | Person | Contributions currently understood |
