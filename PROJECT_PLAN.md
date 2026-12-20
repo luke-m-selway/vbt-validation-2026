@@ -11,7 +11,7 @@ Keep this file current as the team clarifies facts, responsibilities and progres
 
 ## Current position
 
-**The current activity is a proseminar assignment; it has not received ethics approval.** The team is setting up the work so that it can be submitted for ethics review and potentially developed into a publishable study after the assignment. The later publication study may be expanded beyond the assignment. Ethics approval for that future phase must not be implied by the current assignment or by the preparation of participant documents. Whether data collected for the assignment can be used in a later ethics-approved publication study, or whether additional collection will be required, remains to be determined with the relevant institution/ethics body.
+**The current activity is a proseminar assignment; it has not received ethics approval.** The team is setting up the work so that it can be submitted for ethics review and potentially developed into a publishable study after the assignment. The later publication study may be expanded beyond the assignment. P and I have not yet decided what level of involvement, if any, they will have in that publication phase; their participation should therefore remain unassigned rather than assumed. Ethics approval for that future phase must not be implied by the current assignment or by the preparation of participant documents. Whether data collected for the assignment can be used in a later ethics-approved publication study, or whether additional collection will be required, remains to be determined with the relevant institution/ethics body.
 
 The assignment is currently in data collection, with processing work beginning alongside it. One collection session has taken place (18 December 2026), the next is scheduled for 22 December 2026, and further data collection is planned for January 2027. The current assignment recruitment target is 24 participants across six collection sessions. The stated participant eligibility requirements are that participants are healthy and have at least six months of squatting experience. The participant information and consent documents describe collection of health information through the PAR-Q+ questionnaire, alongside training experience and squat performance; the detailed operational screening/exclusion rules should be checked against the procedures applicable to the assignment. Development of the data-processing pipelines and processing of collected data will begin now rather than waiting for data collection to finish.
 
@@ -39,7 +39,7 @@ Statuses are deliberately broad. Update them when the team confirms progress; do
 | I | Assisted with initial study design; involved in data collection; managed set sequencing and load/timing coordination during the 18 December 2026 collection session. I will not be present for the 22 December session. Any contribution to ethics and consent documentation remains to be confirmed. |
 | P | Assisted with initial study design; has been carrying out data collection; is expected to manage timer/timekeeping during the 22 December session; shares responsibility with O for participant contact and enquiries. Any contribution to ethics and consent documentation remains to be confirmed. |
 
-This is a record of known contributions and the current proposed session arrangements, not a final allocation of accountability for the remaining work. Do not infer that a person owns a work package solely because they contributed to its earlier work. Manual QwikVBT processing can be delegated to another team member, but the person has not yet been identified.
+This is a record of known contributions and the current proposed session arrangements, not a final allocation of accountability for the remaining work. The contributions listed for P and I describe their involvement in the current assignment to date; they do not establish their involvement in any later publication phase. Do not infer that a person owns a work package solely because they contributed to its earlier work. Manual QwikVBT processing can be delegated to another team member, but the person has not yet been identified.
 
 ## Items to confirm with the team
 
@@ -53,7 +53,7 @@ This is a record of known contributions and the current proposed session arrange
 - Who will carry out the manual QwikVBT video processing, and how premium account access and video access will be provided.
 - The agreed handling and validation of Vicon marker/reflector position gaps and the acceptance checks for repetition segmentation and MCV outputs.
 - Confirmation of responsibility for organising the separate source outputs into labelled participant files and a master raw-data file for statistical analysis.
-- Leads and supporting contributors for assignment analysis, any later expanded publication analysis and write-up.
+- Leads and supporting contributors for assignment analysis and write-up. P and I to decide whether, and to what extent, they wish to be involved in the later publication phase; do not assume their participation or allocate publication responsibilities before that is agreed.
 
 ## Planning approach
 
