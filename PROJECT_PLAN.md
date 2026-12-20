@@ -22,8 +22,8 @@ Keep this file current as the team clarifies responsibilities and progress. Reco
 | Arrange ethics and participant documentation | Work led by O; status of approval to verify | O led preparation of ethics and consent documentation, with input from L. Contributions from I and P are not yet confirmed. This records authorship/work contribution, not confirmation of ethics approval. |
 | Prepare and pilot the measurement process | Progress/status to confirm | Record any remaining preparation or pilot work here as the team clarifies what was completed. |
 | Collect study data | In progress; further collection planned for January 2027 | One session was completed on 18 December 2026; the next is scheduled for 22 December 2026, with further sessions planned for January. O manages the participant and the session overall. L operates the Vicon system and, for the 22 December session, is expected to manage the spreadsheet and set/load sequence: tracking the predetermined squat weights and telling the team what weight to load next. P has been carrying out data collection and is expected to manage the timer/timekeeping for the 22 December session, including the set intervals and signalling when the participant should begin the next set. These are the proposed arrangements for 22 December. During the 18 December session, I managed the combined set-sequencing and load/timing coordination role. L's presence is currently required for Vicon operation, so a session cannot proceed without L unless an appropriate alternative Vicon operator is arranged. |
-| Process and curate the study data | Starting now, alongside data collection | Begin developing the processing pipelines and processing the data already collected. This work will continue as further data are collected; final curation and quality checks will need to account for the complete usable dataset. |
-| Analyse and interpret the results | Not yet confirmed as started | Carry out the agreed statistical analysis and interpret the findings against the study questions once a sufficiently curated dataset is available. |
+| Process and curate the study data | In progress; pipeline development and processing start alongside collection | **QwikVBT video stream:** every collected video must be manually processed in QwikVBT. The person doing this needs access to the videos and a premium QwikVBT account. For each trial, they must enter the participant number and load correctly so the export is labelled correctly, and capture a screenshot of the plate selection. This repeatable video-processing work can be carried out by another team member; no individual has yet been assigned. **Vicon stream:** finalise the Vicon data pipeline, addressing gaps in marker/reflector positions, then develop a Python workbook/workflow to convert raw marker positions into usable VBT mean concentric velocity (MCV) measurements and ensure correct repetition segmentation. **Integration and handoff:** L is responsible for bringing the raw outputs from all sources into a consistent, usable analysis dataset for the wider team. The handoff should be straightforward for non-technical team members to use for statistical analysis in SPSS or an equivalent package. These processing activities can begin using data already collected and continue as January collection adds further data. |
+| Analyse and interpret the results | Not yet confirmed as started | The wider team will carry out the agreed statistical analysis using the prepared analysis dataset, with SPSS or an equivalent accessible statistical package. Analysis depends on a sufficiently curated dataset. |
 | Write up and disseminate the study | Not yet confirmed as started | Prepare the agreed academic report/manuscript and any presentation or other dissemination output. |
 
 Statuses are deliberately broad. Update them when the team confirms progress; do not treat “substantially complete” as formal sign-off.
@@ -33,11 +33,11 @@ Statuses are deliberately broad. Update them when the team confirms progress; do
 | Person | Contributions currently understood |
 |---|---|
 | O | Provided the laboratory; coordinated with professors and institutions; led preparation of ethics and consent documentation; co-led initial study design with L; manages the participant and the session overall during data collection. |
-| L | Co-led initial study design with O; contributed input to ethics and consent documentation; operates the Vicon system; undertook timekeeping and session record-keeping during the 18 December session; is expected to manage the spreadsheet and set/load sequence on 22 December. L's presence is currently required for Vicon operation. |
+| L | Co-led initial study design with O; contributed input to ethics and consent documentation; operates the Vicon system; undertook timekeeping and session record-keeping during the 18 December session; is expected to manage the spreadsheet and set/load sequence on 22 December; coordinates technical preparation and integration of raw outputs into the analysis-ready dataset. L's presence is currently required for Vicon operation. |
 | I | Assisted with initial study design; involved in data collection; managed set sequencing and load/timing coordination during the 18 December 2026 collection session. I will not be present for the 22 December session. Any contribution to ethics and consent documentation remains to be confirmed. |
 | P | Assisted with initial study design; has been carrying out data collection; is expected to manage timer/timekeeping during the 22 December session. Any contribution to ethics and consent documentation remains to be confirmed. |
 
-This is a record of known contributions and the current proposed session arrangements, not a final allocation of accountability for the remaining work. Do not infer that a person owns a work package solely because they contributed to its earlier work.
+This is a record of known contributions and the current proposed session arrangements, not a final allocation of accountability for the remaining work. Do not infer that a person owns a work package solely because they contributed to its earlier work. Manual QwikVBT processing can be delegated to another team member, but the person has not yet been identified.
 
 ## Items to confirm with the team
 
@@ -46,12 +46,15 @@ This is a record of known contributions and the current proposed session arrange
 - Whether the measurement process was piloted and whether any preparation remains.
 - Whether the proposed split between L (spreadsheet and set/load sequence) and P (timer/timekeeping) works in practice during the 22 December session.
 - Whether session record-keeping will remain with L or be reassigned in future sessions.
-- Leads and supporting contributors for data processing, analysis and write-up.
+- Who will carry out the manual QwikVBT video processing, and how premium account access and video access will be provided.
+- The agreed handling and validation of Vicon marker/reflector position gaps and the acceptance checks for repetition segmentation and MCV outputs.
+- The required variables, structure and checks for the analysis-ready dataset so that the wider team can use it in SPSS or an equivalent package.
+- Leads and supporting contributors for statistical analysis and write-up.
 
 ## Planning approach
 
 Keep the plan at major-work-package level. Break work into smaller actions within the team only where useful for execution. Agree a lead and supporting contributors for each remaining work package before assigning detailed dates.
 
-Use a dependency-led timeline: processing-pipeline development and processing of available data can proceed during data collection; final curation depends on the usable collected dataset; analysis depends on a sufficiently curated dataset; final reporting depends on the analysis.
+Use a dependency-led timeline: QwikVBT processing and Vicon pipeline development can proceed alongside data collection; integration and quality checks combine the available source outputs; statistical analysis depends on a sufficiently curated analysis-ready dataset; final reporting depends on the analysis.
 
 Do not put participant-level data, identifiable recordings, raw motion-capture files or confidential ethics/consent documents in this public repository. Use institution-approved storage and access controls.
