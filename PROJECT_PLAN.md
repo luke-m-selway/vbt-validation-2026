@@ -11,7 +11,7 @@ Keep this file current as the team clarifies responsibilities and progress. Reco
 
 ## Current position
 
-**The study is currently in data collection.** One collection session has taken place (18 December 2026), and the next is scheduled for 22 December 2026. Initial study design and preparation have largely taken place; the plan below records that work retrospectively and focuses future planning on the remaining work.
+**The study is in data collection, with processing work beginning alongside it.** One collection session has taken place (18 December 2026), the next is scheduled for 22 December 2026, and further data collection is planned for January 2027. Development of the data-processing pipelines and processing of collected data will begin now rather than waiting for data collection to finish.
 
 ## Major work packages
 
@@ -21,9 +21,9 @@ Keep this file current as the team clarifies responsibilities and progress. Reco
 | Develop the study design and protocol | Substantially complete | O and L led the initial study design, with I and P assisting. The current protocol document remains a provisional technical baseline; consult the approved study documents for the operative protocol. |
 | Arrange ethics and participant documentation | Work led by O; status of approval to verify | O led preparation of ethics and consent documentation, with input from L. Contributions from I and P are not yet confirmed. This records authorship/work contribution, not confirmation of ethics approval. |
 | Prepare and pilot the measurement process | Progress/status to confirm | Record any remaining preparation or pilot work here as the team clarifies what was completed. |
-| Collect study data | In progress | One session was completed on 18 December 2026; the next is scheduled for 22 December 2026. O manages the participant and the session overall. L operates the Vicon system and, for the 22 December session, is expected to manage the spreadsheet and set/load sequence: tracking the predetermined squat weights and telling the team what weight to load next. P has been carrying out data collection and is expected to manage the timer/timekeeping for the 22 December session, including the set intervals and signalling when the participant should begin the next set. These are the proposed arrangements for 22 December. During the 18 December session, I managed the combined set-sequencing and load/timing coordination role. L's presence is currently required for Vicon operation, so a session cannot proceed without L unless an appropriate alternative Vicon operator is arranged. |
-| Process and curate the study data | Not yet confirmed as started | Prepare the collected recordings and measurements into a documented, quality-checked analysis dataset. |
-| Analyse and interpret the results | Not yet confirmed as started | Carry out the agreed statistical analysis and interpret the findings against the study questions. |
+| Collect study data | In progress; further collection planned for January 2027 | One session was completed on 18 December 2026; the next is scheduled for 22 December 2026, with further sessions planned for January. O manages the participant and the session overall. L operates the Vicon system and, for the 22 December session, is expected to manage the spreadsheet and set/load sequence: tracking the predetermined squat weights and telling the team what weight to load next. P has been carrying out data collection and is expected to manage the timer/timekeeping for the 22 December session, including the set intervals and signalling when the participant should begin the next set. These are the proposed arrangements for 22 December. During the 18 December session, I managed the combined set-sequencing and load/timing coordination role. L's presence is currently required for Vicon operation, so a session cannot proceed without L unless an appropriate alternative Vicon operator is arranged. |
+| Process and curate the study data | Starting now, alongside data collection | Begin developing the processing pipelines and processing the data already collected. This work will continue as further data are collected; final curation and quality checks will need to account for the complete usable dataset. |
+| Analyse and interpret the results | Not yet confirmed as started | Carry out the agreed statistical analysis and interpret the findings against the study questions once a sufficiently curated dataset is available. |
 | Write up and disseminate the study | Not yet confirmed as started | Prepare the agreed academic report/manuscript and any presentation or other dissemination output. |
 
 Statuses are deliberately broad. Update them when the team confirms progress; do not treat “substantially complete” as formal sign-off.
@@ -52,6 +52,6 @@ This is a record of known contributions and the current proposed session arrange
 
 Keep the plan at major-work-package level. Break work into smaller actions within the team only where useful for execution. Agree a lead and supporting contributors for each remaining work package before assigning detailed dates.
 
-Use a simple dependency-led timeline: data processing depends on usable collected data; analysis depends on a sufficiently curated dataset; final reporting depends on the analysis. Some processing and quality checks may proceed while data collection is still underway.
+Use a dependency-led timeline: processing-pipeline development and processing of available data can proceed during data collection; final curation depends on the usable collected dataset; analysis depends on a sufficiently curated dataset; final reporting depends on the analysis.
 
 Do not put participant-level data, identifiable recordings, raw motion-capture files or confidential ethics/consent documents in this public repository. Use institution-approved storage and access controls.
