@@ -6,6 +6,7 @@ Vicon is the criterion measurement system; RepOne is a comparator, not ground tr
 
 ## Working areas
 
+- [`PROJECT_PLAN.md`](PROJECT_PLAN.md) — major work packages, current progress and known team contributions.
 - `protocol/` — approved study procedures and acquisition details.
 - `vicon/` — capture configuration, marker model, processing, and quality control.
 - `analysis/` — analysis code and reproducible outputs.
