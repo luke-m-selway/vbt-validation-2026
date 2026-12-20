@@ -9,6 +9,8 @@ This is the working project-management record for the four-person validation stu
 
 Keep this file current as the team clarifies facts, responsibilities and progress. Record uncertain or second-hand information as unconfirmed rather than presenting it as fact.
 
+The editable team RACI matrix and working timeline are maintained in the [VBT Validation Study — RACI & Timeline Google Sheet](https://docs.google.com/spreadsheets/d/1iEQaNGz_kkdrb5kVCm8XJJAQWwE0UZqIdpMbIIu-CvE/edit). Use the sheet during team discussion to update responsibility allocations and milestone dates; this plan remains the repository record of the project context and decisions.
+
 ## Current position
 
 **The current activity is a proseminar assignment; it has not received ethics approval.** The team is setting up the work so that it can be submitted for ethics review and potentially developed into a publishable study after the assignment. The later publication study may be expanded beyond the assignment. P and I have not yet decided what level of involvement, if any, they will have in that publication phase; their participation should therefore remain unassigned rather than assumed. Ethics approval for that future phase must not be implied by the current assignment or by the preparation of participant documents. Whether data collected for the assignment can be used in a later ethics-approved publication study, or whether additional collection will be required, remains to be determined with the relevant institution/ethics body.
