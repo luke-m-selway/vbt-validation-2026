@@ -32,20 +32,51 @@ The assignment is currently in data collection, with processing work beginning a
 
 Statuses are deliberately broad. Update them when the team confirms progress; do not treat “substantially complete” as formal sign-off.
 
-## Proposed processing work-package split
+## Processing work packages and RACI
 
-The following decomposition is proposed for team discussion and allocation. It identifies substantial outputs, not individual assignments or detailed procedures. Keep work-package ownership unassigned until the team agrees it.
+The packages below define the work to be allocated. The RACI records only assignments that have been confirmed; a dash means no person or group has yet been formally assigned that package. Likely capability or previous contribution is not treated as an agreed assignment.
+
+| Work package | O | L | I | P | Three proseminar members |
+|---|---:|---:|---:|---:|---:|
+| QwikVBT video processing | — | — | — | — | — |
+| Technical source-data processing (QwikVBT exports and Vicon pipeline) | — | — | — | — | — |
+| RepOne output review | — | — | — | — | — |
+| Cross-source repetition matching and reconciliation | — | — | — | — | — |
+| Analysis-dataset assembly and curation | — | — | — | — | — |
+| Final data quality review, documentation and clean-data handoff | — | R/A | — | — | — |
+| Proseminar statistical analysis, interpretation and presentation | — | — | — | — | R/A |
+
+**RACI key:** R = Responsible for doing the work; A = Accountable for the outcome; C = Consulted; I = Informed. R/A means the same confirmed person or group carries both roles. Dashes mean not yet assigned, not that the person has no possible contribution.
+
+The confirmed boundary is that L's proseminar contribution is to provide the clean, documented analysis-ready dataset; it does not extend to the proseminar's statistical analysis, interpretation or presentation. The three proseminar members will organise those activities collectively. No individual split between them has been agreed. The six technical processing packages remain unallocated at person level. L's technical capability makes some of them likely candidates for L, but that is not a confirmed allocation. QwikVBT manual video processing is delegable, but no operator has been confirmed.
+
+### Package scope and outputs
 
 | Processing work package | Scope | Main output / handoff |
 |---|---|---|
-| QwikVBT video processing | Manually process the collected assignment videos in QwikVBT; enter participant and load identifiers; retain the plate-selection screenshot and export for each trial. This manual task can be delegated and requires access to the videos and a premium QwikVBT account. | Correctly labelled QwikVBT exports and their associated plate-selection screenshots. |
-| Technical source-data processing | Technically process the QwikVBT exports and raw Vicon data, including the Python-based workflows, Vicon marker/reflector gap handling, repetition segmentation and derivation of velocity outcomes such as MCV. Current capability suggests this work will likely need to sit with L; this is not yet a formal allocation. | Reproducible, quality-checked per-repetition source measurements, with processing decisions and limitations traceable. |
-| RepOne output review | Review RepOne's device-preprocessed outputs, including ROM and MVC, using checks prepared by the person responsible for technical processing; flag possible phantom or otherwise questionable repetitions. More involved technical checks or coding are not assumed to be within the wider team's current capability. | Reviewed RepOne records with questionable repetitions flagged for technical assessment and reconciliation rather than silently removed. |
-| Cross-source repetition matching and reconciliation | Match QwikVBT, RepOne and Vicon records to the study/session record by participant, load, trial and repetition; use timestamps to investigate identifier typos; identify extra performed repetitions and resolve discrepancies between sources. This requires cross-source technical understanding and is expected to sit with L, with review support from others where useful. Vicon-to-repetition matching remains to be established within this work. | A reconciled record of which measurements correspond to each repetition actually performed, with unresolved or excluded records clearly flagged and reasons retained. |
-| Analysis-dataset assembly and curation | Bring the reconciled source outputs together in a consistent, accessible structure for the wider team; define the variables and preserve links back to source records. The technical integration is expected to sit with L; the wider team can review the resulting structure and data definitions. | A consistent draft analysis dataset with source traceability and defined variables. |
-| Final data quality review, documentation and handoff | Check the assembled dataset for completeness, consistency, missing or implausible values, and unresolved discrepancies; document exclusions and limitations; prepare the variable/data dictionary and hand over the clean dataset in a format suitable for SPSS or equivalent. L's proseminar contribution ends with this data handoff. | A checked, documented analysis-ready dataset and clear handoff to the team responsible for statistical analysis. |
+| QwikVBT video processing | Manually process the collected assignment videos in QwikVBT; enter participant and load identifiers; retain the plate-selection screenshot and export for each trial. Requires video access and a premium QwikVBT account. | Correctly labelled QwikVBT exports and associated plate-selection screenshots. |
+| Technical source-data processing | Process QwikVBT exports and raw Vicon data, including Python workflows, Vicon marker/reflector gap handling, repetition segmentation and derivation of velocity outcomes such as MCV. | Reproducible, quality-checked per-repetition source measurements, with processing decisions and limitations traceable. |
+| RepOne output review | Review RepOne's device-preprocessed outputs, including ROM and MVC; flag possible phantom or otherwise questionable repetitions for technical assessment. | Reviewed RepOne records with questionable repetitions flagged rather than silently removed. |
+| Cross-source repetition matching and reconciliation | Match QwikVBT, RepOne and Vicon records to the study/session record by participant, load, trial and repetition; use timestamps to investigate identifier typos; identify extra performed repetitions and resolve discrepancies. Vicon-to-repetition matching remains to be established. | Reconciled mapping of measurements to each repetition actually performed, with unresolved or excluded records and reasons retained. |
+| Analysis-dataset assembly and curation | Bring reconciled source outputs together in a consistent, accessible structure; define variables and preserve links to source records. | Consistent analysis dataset with source traceability and defined variables. |
+| Final data quality review, documentation and handoff | Check completeness, consistency, missing or implausible values and unresolved discrepancies; document exclusions and limitations; prepare the variable/data dictionary and hand over a dataset suitable for SPSS or equivalent. | Checked, documented analysis-ready dataset and clear handoff to the proseminar members. |
 
-These packages have distinct handoffs but are dependent on one another: manual QwikVBT video processing produces exports; technical source-data processing prepares QwikVBT and Vicon measurements; RepOne review flags questionable records; cross-source matching establishes which measurements correspond to the repetitions actually performed; dataset assembly uses the reconciled records; final review and documentation prepare the dataset for handoff. The manual video processing and technical workflows can progress in parallel where their inputs are available. The likely concentration of technical processing, reconciliation and dataset assembly with L should be made visible during team allocation rather than obscured by the package split. The three proseminar members then organise their own analysis and presentation work.
+The manual QwikVBT video work and technical source-data processing can proceed in parallel where inputs are available. RepOne review can also progress as outputs become available. Cross-source reconciliation depends on the relevant source outputs and session records; dataset assembly depends on reconciled records; final review and documentation precede handoff. Review support from other team members may be useful, but they should not be assumed to have the Python/programming capability needed to implement technical workflows or checks.
+
+## Working timeline
+
+A fully dated Gantt schedule has not yet been agreed. The current plan is a dependency-led sequence, with only one proposed calendar milestone. Internal package deadlines should be set after the proseminar members confirm the handoff date.
+
+| Period / milestone | Work and relationship | Timing status |
+|---|---|---|
+| Alongside ongoing assignment data collection | Manually process available QwikVBT videos; develop and run QwikVBT and Vicon processing workflows; review available RepOne outputs. These streams can progress in parallel as their inputs become available. | In progress; no package-level due dates agreed. |
+| Before dataset assembly | Match repetitions across QwikVBT, RepOne and Vicon against the session record; resolve or flag discrepancies, typos and extra repetitions. | Depends on source outputs; no calendar deadline agreed. |
+| Before clean-data handoff | Assemble the analysis dataset, complete final quality review, document exclusions/limitations and prepare the variable dictionary. | Must be completed before the agreed handoff; internal deadlines not yet set. |
+| **15 January 2027** | Proposed handoff of the clean, documented proseminar dataset, including data collected up to the agreed cut-off. | **Provisional; confirm with the three proseminar members.** |
+| After data handoff | The three proseminar members organise their own statistical analysis, interpretation and presentation. | Confirmed ownership at group level; dates and internal allocation not set here. |
+| After the proseminar data cut-off | Further data collection is intended for the later publication phase, not to be added to the proseminar dataset. | Intended boundary; publication scope, ethics requirements and permitted data use remain to be determined. |
+
+The proposed 15 January handoff is the working milestone for planning backwards, not a confirmed deadline. Data collected after the agreed cut-off are intended for the later publication phase and must be governed separately under the applicable institutional and ethics requirements.
 
 ## Known contribution history
 
