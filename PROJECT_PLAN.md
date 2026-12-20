@@ -21,7 +21,7 @@ Keep this file current as the team clarifies responsibilities and progress. Reco
 | Develop the study design and protocol | Substantially complete | O and L led the initial study design, with I and P assisting. The current protocol document remains a provisional technical baseline; consult the approved study documents for the operative protocol. |
 | Arrange ethics and participant documentation | Work led by O; status of approval to verify | O led preparation of ethics and consent documentation, with input from L. Contributions from I and P are not yet confirmed. This records authorship/work contribution, not confirmation of ethics approval. |
 | Prepare and pilot the measurement process | Progress/status to confirm | Record any remaining preparation or pilot work here as the team clarifies what was completed. |
-| Collect study data | In progress | One session was completed on 18 December 2026; the next is scheduled for 22 December 2026. O manages the participant and the session overall. L operates the Vicon system and has also undertaken timekeeping and session record-keeping. P has been carrying out data collection. During the 18 December session, I managed the set sequence and load/timing coordination: using the spreadsheet and timer to track the predetermined squat weights and intervals, telling the team what weight to load next, and signalling when the participant should begin the next set. I will not be present on 22 December. P or L is expected to cover this coordination role; the allocation between them has not yet been settled. L's presence is currently required for Vicon operation, so a session cannot proceed without L unless an appropriate alternative Vicon operator is arranged. |
+| Collect study data | In progress | One session was completed on 18 December 2026; the next is scheduled for 22 December 2026. O manages the participant and the session overall. L operates the Vicon system and, for the 22 December session, is expected to manage the spreadsheet and set/load sequence: tracking the predetermined squat weights and telling the team what weight to load next. P has been carrying out data collection and is expected to manage the timer/timekeeping for the 22 December session, including the set intervals and signalling when the participant should begin the next set. These are the proposed arrangements for 22 December. During the 18 December session, I managed the combined set-sequencing and load/timing coordination role. L's presence is currently required for Vicon operation, so a session cannot proceed without L unless an appropriate alternative Vicon operator is arranged. |
 | Process and curate the study data | Not yet confirmed as started | Prepare the collected recordings and measurements into a documented, quality-checked analysis dataset. |
 | Analyse and interpret the results | Not yet confirmed as started | Carry out the agreed statistical analysis and interpret the findings against the study questions. |
 | Write up and disseminate the study | Not yet confirmed as started | Prepare the agreed academic report/manuscript and any presentation or other dissemination output. |
@@ -33,19 +33,19 @@ Statuses are deliberately broad. Update them when the team confirms progress; do
 | Person | Contributions currently understood |
 |---|---|
 | O | Provided the laboratory; coordinated with professors and institutions; led preparation of ethics and consent documentation; co-led initial study design with L; manages the participant and the session overall during data collection. |
-| L | Co-led initial study design with O; contributed input to ethics and consent documentation; operates the Vicon system during data collection and has also undertaken timekeeping and session record-keeping. L's presence is currently required for Vicon operation. |
+| L | Co-led initial study design with O; contributed input to ethics and consent documentation; operates the Vicon system; undertook timekeeping and session record-keeping during the 18 December session; is expected to manage the spreadsheet and set/load sequence on 22 December. L's presence is currently required for Vicon operation. |
 | I | Assisted with initial study design; involved in data collection; managed set sequencing and load/timing coordination during the 18 December 2026 collection session. I will not be present for the 22 December session. Any contribution to ethics and consent documentation remains to be confirmed. |
-| P | Assisted with initial study design; has been carrying out data collection; may cover set sequencing and load/timing coordination on 22 December, alongside any other session duties. Any contribution to ethics and consent documentation remains to be confirmed. |
+| P | Assisted with initial study design; has been carrying out data collection; is expected to manage timer/timekeeping during the 22 December session. Any contribution to ethics and consent documentation remains to be confirmed. |
 
-This is a record of known contributions, not a final allocation of accountability for the remaining work. Do not infer that a person owns a work package solely because they contributed to its earlier work.
+This is a record of known contributions and the current proposed session arrangements, not a final allocation of accountability for the remaining work. Do not infer that a person owns a work package solely because they contributed to its earlier work.
 
 ## Items to confirm with the team
 
 - Whether I and/or P contributed to the ethics and consent documentation, and in what capacity.
 - The formal status and dates of the relevant ethics/institutional approvals.
 - Whether the measurement process was piloted and whether any preparation remains.
-- Whether P or L will cover set sequencing and load/timing coordination on 22 December, and how this fits alongside their other session responsibilities.
-- Whether P (or another team member) will take over timekeeping and session record-keeping in future sessions, and how this fits alongside Vicon operation.
+- Whether the proposed split between L (spreadsheet and set/load sequence) and P (timer/timekeeping) works in practice during the 22 December session.
+- Whether session record-keeping will remain with L or be reassigned in future sessions.
 - Leads and supporting contributors for data processing, analysis and write-up.
 
 ## Planning approach
